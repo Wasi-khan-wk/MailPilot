@@ -1,0 +1,27 @@
+
+# Gmail API Integration
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# Database
+pyodbc
+SQLAlchemy
+
+# Data Processing & Reports
+pandas
+openpyxl
+reportlab
+
+# Backend API
+fastapi
+uvicorn[standard]
+
+# Scheduling & Automation
+APScheduler
+
+# Environment Variables
+python-dotenv
+
+# Logging & Utilities
+requests
